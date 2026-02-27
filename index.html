@@ -49,9 +49,6 @@
       backdrop-filter: blur(10px);
       border: 1px solid rgba(255,255,255,0.1);
     }
-    .form-group {
-      margin-bottom: 1rem;
-    }
     input[type="email"] {
       width: 100%;
       padding: 1rem;
@@ -66,7 +63,7 @@
       outline: none;
       border-color: #667eea;
     }
-    button {
+    input[type="submit"] {
       width: 100%;
       padding: 1rem;
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -78,7 +75,7 @@
       cursor: pointer;
       transition: transform 0.2s;
     }
-    button:hover {
+    input[type="submit"]:hover {
       transform: translateY(-2px);
     }
     .social {
@@ -104,6 +101,13 @@
       font-size: 0.85rem;
       color: #718096;
     }
+    .privacy a {
+      color: #718096;
+      text-decoration: none;
+    }
+    .privacy a:hover {
+      color: #a0aec0;
+    }
   </style>
 </head>
 <body>
@@ -115,14 +119,13 @@
       No hype. No panic. Just pattern recognition served with a side of ironic detachment.
     </p>
     
-    <form class="signup-form" action="https://buttondown.email/api/emails/embed-subscribe/plot-twist" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.email/plot-twist', 'popupwindow'); return true;">
-      <input type="hidden" value="1" name="embed" />
-      <div class="form-group">
-        <input type="email" name="email" placeholder="your@email.com" required>
-      </div>
-      <button type="submit">Subscribe — It's Free <span style="opacity: 0.6">→</button>
-      <input type="hidden" name="tag" value="website-hero" />
-      <p class="privacy">Unsubscribe anytime. No spam. No BS.</p>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/ArtyCraftson" method="post" class="embeddable-buttondown-form signup-form" referrerpolicy="unsafe-url">
+      <label for="bd-email" style="display: block; margin-bottom: 0.5rem; color: #a0aec0; font-size: 0.9rem;">Enter your email</label>
+      <input type="email" name="email" id="bd-email" placeholder="your@email.com" required />
+      <input type="submit" value="Subscribe" />
+      <p class="privacy">
+        <a href="https://buttondown.com/refer/ArtyCraftson" target="_blank">Powered by Buttondown.</a>
+      </p>
     </form>
     
     <div class="social">
