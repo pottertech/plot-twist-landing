@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plot Twist - Weekly Insights for the Unsurprised</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 600px;
+      text-align: center;
+    }
+    .logo {
+      font-size: 3rem;
+      font-weight: 900;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .tagline {
+      font-size: 1.25rem;
+      color: #a0aec0;
+      margin-bottom: 2rem;
+      font-weight: 300;
+    }
+    .description {
+      font-size: 1.1rem;
+      color: #cbd5e0;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+    .signup-form {
+      background: rgba(255,255,255,0.05);
+      padding: 2rem;
+      border-radius: 16px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .form-group {
+      margin-bottom: 1rem;
+    }
+    input[type="email"] {
+      width: 100%;
+      padding: 1rem;
+      border: 2px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      background: rgba(0,0,0,0.2);
+      color: #fff;
+      font-size: 1rem;
+      transition: all 0.3s;
+    }
+    input[type="email"]:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+    button {
+      width: 100%;
+      padding: 1rem;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    button:hover {
+      transform: translateY(-2px);
+    }
+    .social {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+    }
+    .social a {
+      color: #a0aec0;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      transition: all 0.3s;
+    }
+    .social a:hover {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+    }
+    .privacy {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: #718096;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="logo">PLOT TWIST</h1>
+    <p class="tagline">Weekly insights for the unsurprised.</p>
+    <p class="description">
+      Gen X perspective on AI, culture, and the slow-motion collapse of everything we were promised. 
+      No hype. No panic. Just pattern recognition served with a side of ironic detachment.
+    </p>
+    
+    <form class="signup-form" action="https://buttondown.email/api/emails/embed-subscribe/plot-twist" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.email/plot-twist', 'popupwindow'); return true;">
+      <input type="hidden" value="1" name="embed" />
+      <div class="form-group">
+        <input type="email" name="email" placeholder="your@email.com" required>
+      </div>
+      <button type="submit">Subscribe — It's Free <span style="opacity: 0.6">→</button>
+      <input type="hidden" name="tag" value="website-hero" />
+      <p class="privacy">Unsubscribe anytime. No spam. No BS.</p>
+    </form>
+    
+    <div class="social">
+      <a href="https://youtube.com/@PlotTwist">YouTube</a>
+      <a href="#">X/Twitter</a>
+    </div>
+  </div>
+</body>
+</html>
